@@ -1,6 +1,6 @@
 # task1_round2_DD
 
-- **Problem statement:** https://app.logicloom.iitmparadox.org/round2/4
+- **Problem statement, Train & Test set** https://app.logicloom.iitmparadox.org/round2/4
 
 ## Run Validator
 
